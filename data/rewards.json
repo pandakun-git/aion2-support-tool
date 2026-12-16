@@ -1,11 +1,11 @@
 {
   "schema": "aion2-rewards-v2",
-  "updated_at": "2026-12-15T14:40:25Z",
-  "attempted_at": "2026-12-15T14:40:25Z",
+  "updated_at": "2026-12-16T08:55:44Z",
+  "attempted_at": "2026-12-16T08:55:44Z",
   "sources": {
     "steam": {
       "ok": true,
-      "last_success_at": "2026-12-15T14:40:25Z",
+      "last_success_at": "2026-12-16T08:55:44Z",
       "error": null,
       "found_coupons": 0,
       "found_drops": 0,
@@ -20,14 +20,14 @@
     "x_public": {
       "ok": false,
       "last_success_at": null,
-      "error": "HTTP Error 429: Too Many Requests",
+      "error": "list indices must be integers or slices, not str",
       "label": "日本公式X公開投稿・未初回取得"
     },
     "nc_global": {
       "ok": true,
-      "last_success_at": "2026-12-15T14:40:25Z",
+      "last_success_at": "2026-12-16T08:55:44Z",
       "error": null,
-      "found_coupons": 1,
+      "found_coupons": 0,
       "found_drops": 0,
       "label": "AION2公式掲示板"
     }
