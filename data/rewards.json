@@ -1,11 +1,11 @@
 {
   "schema": "aion2-rewards-v2",
-  "updated_at": "2026-12-16T08:55:44Z",
-  "attempted_at": "2026-12-16T08:55:44Z",
+  "updated_at": "2026-12-16T21:42:56Z",
+  "attempted_at": "2026-12-16T21:42:56Z",
   "sources": {
     "steam": {
       "ok": true,
-      "last_success_at": "2026-12-16T08:55:44Z",
+      "last_success_at": "2026-12-16T21:42:56Z",
       "error": null,
       "found_coupons": 0,
       "found_drops": 0,
@@ -20,14 +20,14 @@
     "x_public": {
       "ok": false,
       "last_success_at": null,
-      "error": "list indices must be integers or slices, not str",
+      "error": "HTTP Error 530: <none>",
       "label": "日本公式X公開投稿・未初回取得"
     },
     "nc_global": {
       "ok": true,
-      "last_success_at": "2026-12-16T08:55:44Z",
+      "last_success_at": "2026-12-16T21:42:56Z",
       "error": null,
-      "found_coupons": 0,
+      "found_coupons": 2,
       "found_drops": 0,
       "label": "AION2公式掲示板"
     }
@@ -61,6 +61,16 @@
       "source": "https://aion2.plaync.com/ja-jp/board/notice/view?articleId=6afd7720add8ebf0b13a7332",
       "confidence": "AION2 Global公式掲示板",
       "published_title": "[お知らせ]「最優秀賞」「人気ゲーム賞」受賞記念クーポンのご案内"
+    },
+    {
+      "code": "AION2WITHYOU",
+      "expires": null,
+      "expiry_note": "期限は公式告知で確認",
+      "region": "日本語グローバル版（対象サーバーは告知を確認）",
+      "reward": "公式告知で内容を確認",
+      "source": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b218e301661b6444b4d8929",
+      "confidence": "AION2 Global公式掲示板",
+      "published_title": "[Notice] 2026 Holiday & New Year Celebration Coupon"
     }
   ],
   "drops": [
