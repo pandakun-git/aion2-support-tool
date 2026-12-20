@@ -1,11 +1,11 @@
 {
   "schema": "aion2-rewards-v2",
-  "updated_at": "2026-12-20T06:17:25Z",
-  "attempted_at": "2026-12-20T06:17:25Z",
+  "updated_at": "2026-12-20T13:17:30Z",
+  "attempted_at": "2026-12-20T13:17:30Z",
   "sources": {
     "steam": {
       "ok": true,
-      "last_success_at": "2026-12-20T06:17:25Z",
+      "last_success_at": "2026-12-20T13:17:30Z",
       "error": null,
       "found_coupons": 0,
       "found_drops": 0,
@@ -20,12 +20,12 @@
     "x_public": {
       "ok": false,
       "last_success_at": null,
-      "error": "The read operation timed out",
+      "error": "list indices must be integers or slices, not str",
       "label": "日本公式X公開投稿・未初回取得"
     },
     "nc_global": {
       "ok": true,
-      "last_success_at": "2026-12-20T06:17:25Z",
+      "last_success_at": "2026-12-20T13:17:30Z",
       "error": null,
       "found_coupons": 2,
       "found_drops": 0,
