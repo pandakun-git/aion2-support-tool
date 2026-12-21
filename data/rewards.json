@@ -1,11 +1,11 @@
 {
   "schema": "aion2-rewards-v2",
-  "updated_at": "2026-12-20T22:22:11Z",
-  "attempted_at": "2026-12-20T22:22:11Z",
+  "updated_at": "2026-12-21T07:15:12Z",
+  "attempted_at": "2026-12-21T07:15:12Z",
   "sources": {
     "steam": {
       "ok": true,
-      "last_success_at": "2026-12-20T22:22:11Z",
+      "last_success_at": "2026-12-21T07:15:12Z",
       "error": null,
       "found_coupons": 0,
       "found_drops": 0,
@@ -25,7 +25,7 @@
     },
     "nc_global": {
       "ok": true,
-      "last_success_at": "2026-12-20T22:22:11Z",
+      "last_success_at": "2026-12-21T07:15:12Z",
       "error": null,
       "found_coupons": 2,
       "found_drops": 0,
