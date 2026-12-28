@@ -1,11 +1,11 @@
 {
   "schema": "aion2-rewards-v2",
-  "updated_at": "2026-12-27T22:52:04Z",
-  "attempted_at": "2026-12-27T22:52:04Z",
+  "updated_at": "2026-12-28T08:05:12Z",
+  "attempted_at": "2026-12-28T08:05:12Z",
   "sources": {
     "steam": {
       "ok": true,
-      "last_success_at": "2026-12-27T22:52:04Z",
+      "last_success_at": "2026-12-28T08:05:12Z",
       "error": null,
       "found_coupons": 0,
       "found_drops": 0,
@@ -14,7 +14,7 @@
     "lounge": {
       "ok": false,
       "last_success_at": null,
-      "error": "<urlopen error timed out>",
+      "error": "No public Lounge feed links available",
       "label": "PURPLE Lounge・未初回取得"
     },
     "x_public": {
@@ -25,7 +25,7 @@
     },
     "nc_global": {
       "ok": true,
-      "last_success_at": "2026-12-27T22:52:04Z",
+      "last_success_at": "2026-12-28T08:05:12Z",
       "error": null,
       "found_coupons": 2,
       "found_drops": 0,
