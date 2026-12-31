@@ -1,11 +1,11 @@
 {
   "schema": "aion2-rewards-v2",
-  "updated_at": "2026-12-31T07:56:56Z",
-  "attempted_at": "2026-12-31T07:56:56Z",
+  "updated_at": "2026-12-31T20:31:39Z",
+  "attempted_at": "2026-12-31T20:31:39Z",
   "sources": {
     "steam": {
       "ok": true,
-      "last_success_at": "2026-12-31T07:56:56Z",
+      "last_success_at": "2026-12-31T20:31:39Z",
       "error": null,
       "found_coupons": 0,
       "found_drops": 0,
@@ -14,18 +14,18 @@
     "lounge": {
       "ok": false,
       "last_success_at": null,
-      "error": "<urlopen error timed out>",
+      "error": "No public Lounge feed links available",
       "label": "PURPLE Lounge・未初回取得"
     },
     "x_public": {
       "ok": false,
       "last_success_at": null,
-      "error": "list indices must be integers or slices, not str",
+      "error": "HTTP Error 403: Forbidden",
       "label": "日本公式X公開投稿・未初回取得"
     },
     "nc_global": {
       "ok": true,
-      "last_success_at": "2026-12-31T07:56:56Z",
+      "last_success_at": "2026-12-31T20:31:39Z",
       "error": null,
       "found_coupons": 2,
       "found_drops": 0,
